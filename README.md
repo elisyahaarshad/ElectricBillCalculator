@@ -41,7 +41,7 @@ Electric Bill Calculator helps users calculate their monthly electricity charges
 
 Download the APK file from this repository:
 
-**ElectricBillCalculator.apk**
+**electricbill.apk**
 
 Download the file and install it on an Android device.
 
