@@ -39,7 +39,7 @@ Electric Bill Calculator helps users calculate their monthly electricity charges
 
 ## 📥 Download Application
 
-Download the APK file from this repository:
+Download the APK file from this repository: app/release
 
 **electricbill.apk**
 
